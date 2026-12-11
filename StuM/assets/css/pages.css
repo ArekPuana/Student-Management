@@ -1,0 +1,627 @@
+/* ==========================================================================
+   StuM - Page styles
+   Style riêng cho từng trang. Hiện tại: ui-kit.html.
+   ========================================================================== */
+
+/* ---------- UI Kit showcase ---------- */
+
+.ui-kit-header {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 32px 16px 0;
+}
+
+.ui-kit-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px;
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+.ui-kit-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+  padding: 24px;
+  border: 1px solid hsl(var(--border));
+  border-radius: calc(var(--radius) + 4px);
+  background-color: hsl(var(--background));
+  color: hsl(var(--foreground));
+}
+
+.ui-kit-section {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.ui-kit-row {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid hsl(var(--border));
+}
+
+.ui-kit-row:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.ui-kit-row-label {
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: hsl(var(--foreground) / 0.6);
+}
+
+.ui-kit-row-items {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+
+.ui-kit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.ui-kit-fields {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .ui-kit-fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .ui-kit-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* ---------- Shared page pieces ---------- */
+
+.card .table-wrap {
+  border: none;
+  border-radius: 0;
+}
+
+.card .pagination {
+  border-top: 1px solid hsl(var(--border));
+}
+
+.table-wrap .pagination {
+  border-top: 1px solid hsl(var(--border));
+}
+
+.detail-section-title {
+  margin-top: 8px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: hsl(var(--foreground) / 0.6);
+}
+
+.page-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  min-width: 0;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+@media (min-width: 768px) {
+  .form-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .form-grid .field-full {
+    grid-column: 1 / -1;
+  }
+}
+
+.modal-form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.tab-panel {
+  padding: 24px;
+}
+
+.settings-section {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.settings-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.settings-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 4px;
+}
+
+.detail-list {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 12px 16px;
+  margin: 0;
+  font-size: 14px;
+}
+
+.detail-list dt {
+  color: hsl(var(--foreground) / 0.6);
+}
+
+.detail-list dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.state-panel {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 48px 24px;
+  text-align: center;
+}
+
+.state-panel-icon {
+  color: hsl(var(--destructive));
+}
+
+.state-panel-icon svg {
+  width: 48px;
+  height: 48px;
+}
+
+.inline-grade-input {
+  width: 88px;
+  height: 32px;
+  padding: 0 8px;
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+
+.grade-cell-saving {
+  opacity: 0.6;
+}
+
+.table-toolbar-count {
+  font-size: 14px;
+  color: hsl(var(--foreground) / 0.6);
+}
+
+/* ---------- Dashboard ---------- */
+
+.kpi-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+}
+
+/* Cùng số cột và khoảng cách ngang với .kpi-grid để các khung thẳng mép với hàng chỉ số phía trên */
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 24px 16px;
+}
+
+@media (min-width: 640px) {
+  .kpi-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1024px) {
+  .kpi-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .dashboard-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  /* Biểu đồ chiếm 3 cột: mép phải thẳng với ô "Tỷ lệ tốt nghiệp" */
+  .dashboard-grid .dashboard-wide {
+    grid-column: span 3;
+  }
+
+  .dashboard-grid .dashboard-full {
+    grid-column: 1 / -1;
+  }
+}
+
+.chart-legend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 12px;
+  color: hsl(var(--foreground) / 0.6);
+}
+
+.chart-legend-swatch {
+  width: 12px;
+  height: 3px;
+  border-radius: 2px;
+  background-color: hsl(var(--primary));
+}
+
+/* ---------- Auth (login) ---------- */
+
+.auth-brand-title {
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.auth-brand-text {
+  max-width: 420px;
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+.auth-brand-features {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  font-size: 14px;
+}
+
+.auth-brand-features li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.auth-brand-features svg {
+  width: 16px;
+  height: 16px;
+}
+
+.auth-form-title {
+  font-size: 24px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.auth-form-subtitle {
+  font-size: 14px;
+  color: hsl(var(--foreground) / 0.6);
+}
+
+.auth-demo-hint {
+  padding: 12px;
+  border-radius: var(--radius);
+  background-color: hsl(var(--secondary));
+  font-size: 12px;
+  color: hsl(var(--foreground) / 0.7);
+}
+
+.auth-demo-hint code {
+  font-family: ui-monospace, SFMono-Regular, Consolas, monospace;
+  font-size: 12px;
+}
+
+.auth-brand-head {
+  height: auto;
+  padding: 0;
+  border-bottom: none;
+  color: hsl(var(--sidebar-foreground));
+}
+
+.auth-brand-mark {
+  display: block;
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  box-shadow: 0 0 0 2px hsl(var(--sidebar-foreground) / 0.7), var(--shadow-md);
+  object-fit: cover;
+}
+
+/* ---------- Biểu đồ cột (dashboard) ---------- */
+
+.chart-bar {
+  fill: hsl(var(--primary) / 0.85);
+}
+
+.chart-bar:hover {
+  fill: hsl(var(--primary));
+}
+
+/* ---------- Thanh tab (danh mục học vụ) ---------- */
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 16px;
+  overflow-x: auto;
+  border-bottom: 1px solid hsl(var(--border));
+}
+
+.tab {
+  padding: 10px 14px;
+  border: none;
+  border-bottom: 2px solid transparent;
+  background: none;
+  color: hsl(var(--foreground) / 0.7);
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.tab:hover {
+  color: hsl(var(--foreground));
+}
+
+.tab[aria-selected="true"] {
+  color: hsl(var(--primary));
+  border-bottom-color: hsl(var(--primary));
+}
+
+.tab:focus-visible {
+  outline: 2px solid hsl(var(--ring));
+  outline-offset: -2px;
+}
+
+/* ---------- Chi tiết điều kiện tốt nghiệp ---------- */
+
+.elig {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  font-size: 14px;
+}
+
+.elig .is-pass {
+  --elig-color: hsl(var(--success));
+  --elig-soft: hsl(var(--success-soft));
+}
+
+.elig .is-fail {
+  --elig-color: hsl(var(--destructive));
+  --elig-soft: hsl(var(--destructive-soft));
+}
+
+.elig .is-unknown {
+  --elig-color: hsl(var(--warning));
+  --elig-soft: hsl(var(--warning-soft));
+}
+
+.elig-banner {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 16px;
+  border: 1px solid var(--elig-soft);
+  border-left-width: 4px;
+  border-radius: var(--radius);
+  background-color: color-mix(in srgb, var(--elig-soft) 22%, transparent);
+}
+
+.elig-banner > svg {
+  width: 28px;
+  height: 28px;
+  flex-shrink: 0;
+  color: var(--elig-color);
+}
+
+.elig-banner-title {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+}
+
+.elig-banner-sub {
+  margin: 2px 0 0;
+  color: hsl(var(--foreground) / 0.7);
+}
+
+.elig-profile {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px 24px;
+  margin: 0;
+}
+
+.elig-profile dt {
+  margin-bottom: 2px;
+  color: hsl(var(--foreground) / 0.6);
+  font-size: 12px;
+}
+
+.elig-profile dd {
+  margin: 0;
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+
+.elig-metrics {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.elig-metric {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 14px;
+  border: 1px solid hsl(var(--border));
+  border-radius: var(--radius);
+  background-color: hsl(var(--secondary) / 0.35);
+}
+
+.elig-metric-label,
+.elig-metric-note {
+  color: hsl(var(--foreground) / 0.65);
+  font-size: 12px;
+}
+
+.elig-metric-value {
+  font-size: 22px;
+  font-weight: 700;
+  line-height: 1.2;
+  font-variant-numeric: tabular-nums;
+}
+
+.elig-bar {
+  position: relative;
+  height: 8px;
+  border-radius: 999px;
+  background-color: hsl(var(--destructive-soft) / 0.35);
+}
+
+.elig-bar.is-done {
+  background-color: hsl(var(--success-soft) / 0.3);
+}
+
+.elig-bar-fill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  background-color: hsl(var(--destructive-soft));
+}
+
+.elig-bar.is-done .elig-bar-fill {
+  background-color: hsl(var(--success-soft));
+}
+
+.elig-bar-marker {
+  position: absolute;
+  top: -3px;
+  bottom: -3px;
+  width: 2px;
+  margin-left: -1px;
+  border-radius: 1px;
+  background-color: hsl(var(--foreground) / 0.7);
+}
+
+.elig-section-title {
+  margin: 0 0 10px;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.elig-list {
+  display: flex;
+  flex-direction: column;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  border: 1px solid hsl(var(--border));
+  border-radius: var(--radius);
+}
+
+.elig-item {
+  display: flex;
+  gap: 12px;
+  padding: 12px 14px;
+}
+
+.elig-item + .elig-item {
+  border-top: 1px solid hsl(var(--border));
+}
+
+.elig-item.is-fail {
+  background-color: hsl(var(--destructive-soft) / 0.1);
+}
+
+.elig-item-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background-color: var(--elig-soft);
+  color: hsl(120 30% 12%);
+}
+
+.elig-item-icon svg {
+  width: 14px;
+  height: 14px;
+  stroke-width: 3;
+}
+
+.elig-item-body {
+  flex: 1;
+  min-width: 0;
+}
+
+.elig-item-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.elig-item-title {
+  font-weight: 600;
+}
+
+.elig-item-status {
+  flex-shrink: 0;
+  color: var(--elig-color);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.elig-item-text {
+  margin: 2px 0 0;
+  color: hsl(var(--foreground) / 0.7);
+}
+
+.elig-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.elig-chips li {
+  padding: 3px 10px;
+  border: 1px solid hsl(var(--destructive-soft));
+  border-radius: 999px;
+  background-color: hsl(var(--card));
+  font-size: 12px;
+}
+
+@media (max-width: 640px) {
+  .elig-profile,
+  .elig-metrics {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
